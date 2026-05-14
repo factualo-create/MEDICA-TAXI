@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taxi Médical PACA | Transport Hospitalier Marseille & Aix</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        .btn-primary {
+            background: linear-gradient(to right, #1e40af, #3b82f6);
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background: linear-gradient(to right, #1d4ed8, #2563eb);
+            transform: translateY(-2px);
+        }
+        .testimonial-bg {
+            background-color: #f8fafc;
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Barre de navigation -->
+    <nav class="bg-white shadow-md fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <i class="fas fa-ambulance text-blue-600 text-3xl mr-2"></i>
+                    <span class="text-xl font-bold text-gray-800">Taxi Médical PACA</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#accueil" class="text-gray-600 hover:text-blue-600 font-medium transition">Accueil</a>
+                    <a href="#services" class="text-gray-600 hover:text-blue-600 font-medium transition">Services</a>
+                    <a href="#tarifs" class="text-gray-600 hover:text-blue-600 font-medium transition">Tarifs</a>
+                    <a href="#reservation" class="text-gray-600 hover:text-blue-600 font-medium transition">Réservation</a>
+                    <a href="#contact" class="text-gray-600 hover:text-blue-600 font-medium transition">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-600 focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Menu mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-2 space-y-2">
+                <a href="#accueil" class="block text-gray-600 hover:text-blue-600 py-2">Accueil</a>
+                <a href="#services" class="block text-gray-600 hover:text-blue-600 py-2">Services</a>
+                <a href="#tarifs" class="block text-gray-600 hover:text-blue-600 py-2">Tarifs</a>
+                <a href="#reservation" class="block text-gray-600 hover:text-blue-600 py-2">Réservation</a>
+                <a href="#contact" class="block text-gray-600 hover:text-blue-600 py-2">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Hero -->
+    <section id="accueil" class="hero-bg h-screen flex items-center justify-center text-white pt-20">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold mb-4">Transport Médical en PACA</h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">Service de taxi dédié aux patients et professionnels de santé à Marseille, Aix-en-Provence et toute la région PACA.</p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="tel:+33612345678" class="btn-primary text-white font-bold py-3 px-8 rounded-lg inline-flex items-center justify-center">
+                    <i class="fas fa-phone mr-2"></i> Appeler maintenant
+                </a>
+                <a href="#reservation" class="bg-transparent border-2 border-white text-white font-bold py-3 px-8 rounded-lg hover:bg-white hover:text-blue-600 transition duration-300">
+                    Réserver en ligne
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Services -->
+    <section id="services" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Nos Services de Transport Médical</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Des solutions adaptées pour les patients, les hôpitaux et les professionnels de santé.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md">
+                    <div class="text-blue-600 mb-4">
+                        <i class="fas fa-hospital text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Transports Hospitaliers</h3>
+                    <p class="text-gray-600 mb-4">Transport sécurisé vers les hôpitaux de Marseille (AP-HM, Clinique La Casamance, etc.) et Aix-en-Provence (CHU, Clinique Axium).</p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-blue-600 mr-2"></i>Véhicules adaptés (PMR)</li>
+                        <li><i class="fas fa-check text-blue-600 mr-2"></i>Chauffeurs formés aux gestes de premiers secours</li>
+                        <li><i class="fas fa-check text-blue-600 mr-2"></i>Disponibilité 24h/24 et 7j/7</li>
+                    </ul>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md">
+                    <div class="text-blue-600 mb-4">
+                        <i class="fas fa-wheelchair text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Transport de Personnes à Mobilité Réduite</h3>
+                    <p class="text-gray-600 mb-4">Véhicules équipés pour les patients en fauteuil roulant ou à mobilité réduite.</p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-blue-600 mr-2"></i>Rampes d'accès</li>
+                        <li><i class="fas fa-check text-blue-600 mr-2"></i>Sièges pivotants</li>
+                        <li><i class="fas fa-check text-blue-600 mr-2"></i>Accompagnement personnalisé</li>
+                    </ul>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card bg-white p-8 rounded-lg shadow-md">
+                    <div class="text-blue-600 mb-4">
+                        <i class="fas fa-calendar-check text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Réservations pour Rendez-vous</h3>
+                    <p class="text-gray-600 mb-4">Transport pour vos rendez-vous médicaux, examens ou consultations.</p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li><i class="fas fa-check text-blue-600 mr-2"></i>Réservation en ligne ou par téléphone</li>
+                        <li><i class="fas fa-check text-blue-600 mr-2"></i>Suivi en temps réel</li>
+                        <li><i class="fas fa-check text-blue-600 mr-2"></i>Paiement sécurisé (CB, chèques, espèces)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Tarifs -->
+    <section id="tarifs" class="py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Nos Tarifs</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Tarifs transparents et adaptés à vos besoins. Devis gratuit sur demande.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="bg-white p-8 rounded-lg shadow-md border border-gray-200">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Transports Standard</h3>
+                    <p class="text-gray-600 mb-6">Pour les trajets entre Marseille et Aix-en-Provence.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex justify-between"><span>Marseille → Aix-en-Provence</span> <span class="font-bold text-blue-600">45€</span></li>
+                        <li class="flex justify-between"><span>Marseille → Aubagne</span> <span class="font-bold text-blue-600">30€</span></li>
+                        <li class="flex justify-between"><span>Marseille → Vitrolles</span> <span class="font-bold text-blue-600">35€</span></li>
+                        <li class="flex justify-between"><span>Aix-en-Provence → Salon-de-Provence</span> <span class="font-bold text-blue-600">50€</span></li>
+                    </ul>
+                    <p class="text-sm text-gray-500">*Tarifs indicatifs. Supplément pour trajets de nuit ou jours fériés.</p>
+                </div>
+                <div class="bg-blue-600 p-8 rounded-lg shadow-md text-white">
+                    <h3 class="text-2xl font-bold mb-4">Transports Médicalisés</h3>
+                    <p class="mb-6">Pour les patients nécessitant une assistance spécifique.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex justify-between"><span>Transport PMR</span> <span class="font-bold">60€/trajet</span></li>
+                        <li class="flex justify-between"><span>Accompagnement médical</span> <span class="font-bold">80€/trajet</span></li>
+                        <li class="flex justify-between"><span>Urgences (24h/24)</span> <span class="font-bold">Tarif sur devis</span></li>
+                    </ul>
+                    <a href="#contact" class="bg-white text-blue-600 font-bold py-2 px-6 rounded-lg hover:bg-gray-100 transition duration-300">
+                        Demander un devis
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Réservation -->
+    <section id="reservation" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Réservez Votre Transport</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Remplissez le formulaire pour une réservation rapide et sécurisée.</p>
+            </div>
+            <div class="max-w-2xl mx-auto bg-white p-8 rounded-lg shadow-md">
+                <form action="#" method="POST">
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label for="nom" class="block text-gray-700 font-medium mb-2">Nom</label>
+                            <input type="text" id="nom" name="nom" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="prenom" class="block text-gray-700 font-medium mb-2">Prénom</label>
+                            <input type="text" id="prenom" name="prenom" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                        </div>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label for="telephone" class="block text-gray-700 font-medium mb-2">Téléphone</label>
+                            <input type="tel" id="telephone" name="telephone" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Email</label>
+                            <input type="email" id="email" name="email" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <label for="depart" class="block text-gray-700 font-medium mb-2">Lieu de départ</label>
+                        <select id="depart" name="depart" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="Hôpital de la Timone (Marseille)">Hôpital de la Timone (Marseille)</option>
+                            <option value="Hôpital Européen (Marseille)">Hôpital Européen (Marseille)</option>
+                            <option value="Clinique La Casamance (Marseille)">Clinique La Casamance (Marseille)</option>
+                            <option value="CHU d'Aix-en-Provence">CHU d'Aix-en-Provence</option>
+                            <option value="Clinique Axium (Aix)">Clinique Axium (Aix)</option>
+                            <option value="Autre (préciser)">Autre (préciser)</option>
+                        </select>
+                    </div>
+                    <div class="mb-6">
+                        <label for="arrivee" class="block text-gray-700 font-medium mb-2">Lieu d'arrivée</label>
+                        <select id="arrivee" name="arrivee" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="Hôpital de la Timone (Marseille)">Hôpital de la Timone (Marseille)</option>
+                            <option value="Hôpital Européen (Marseille)">Hôpital Européen (Marseille)</option>
+                            <option value="Clinique La Casamance (Marseille)">Clinique La Casamance (Marseille)</option>
+                            <option value="CHU d'Aix-en-Provence">CHU d'Aix-en-Provence</option>
+                            <option value="Clinique Axium (Aix)">Clinique Axium (Aix)</option>
+                            <option value="Autre (préciser)">Autre (préciser)</option>
+                        </select>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label for="date" class="block text-gray-700 font-medium mb-2">Date</label>
+                            <input type="date" id="date" name="date" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="heure" class="block text-gray-700 font-medium mb-2">Heure</label>
+                            <input type="time" id="heure" name="heure" required class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <label for="remarques" class="block text-gray-700 font-medium mb-2">Remarques (besoins spécifiques, PMR, etc.)</label>
+                        <textarea id="remarques" name="remarques" rows="4" class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-600 focus:border-transparent"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary text-white font-bold py-3 px-8 rounded-lg w-full">
+                        Réserver
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Témoignages -->
+    <section class="py-16 testimonial-bg">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Ils Nous Font Confiance</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Découvrez les retours de nos clients satisfaits.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="bg-white p-8 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-quote-left text-blue-600 text-2xl mr-4"></i>
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Service impeccable et chauffeurs très professionnels. Transport sécurisé pour ma mère en fauteuil roulant. Je recommande à 100% !"</p>
+                    <p class="text-blue-600 font-medium">— Marie D., Marseille</p>
+                </div>
+                <div class="bg-white p-8 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-quote-left text-blue-600 text-2xl mr-4"></i>
+                        <div class="flex text-yellow-400">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Toujours à l'heure pour mes rendez-vous à l'hôpital. Un grand merci pour votre réactivité, même en urgence."</p>
+                    <p class="text-blue-600 font-medium">— Jean L., Aix-en-Provence</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Contactez-Nous</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Disponibles 24h/24 et 7j/7 pour vos transports médicaux.</p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+                <div class="space-y-6">
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-blue-600 p-3 rounded-lg">
+                            <i class="fas fa-phone text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Téléphone</h3>
+                            <p class="text-gray-600">Appel gratuit 24h/24</p>
+                            <a href="tel:+33612345678" class="text-blue-600 font-medium hover:underline">+33 6 12 34 56 78</a>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-blue-600 p-3 rounded-lg">
+                            <i class="fas fa-envelope text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Email</h3>
+                            <p class="text-gray-600">Réponse sous 24h</p>
+                            <a href="mailto:contact@taxi-medical-paca.fr" class="text-blue-600 font-medium hover:underline">contact@taxi-medical-paca.fr</a>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="bg-blue-600 p-3 rounded-lg">
+                            <i class="fas fa-map-marker-alt text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-800">Adresse</h3>
+                            <p class="text-gray-600">123 Rue du Taxi Médical<br>13000 Marseille, France</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-blue-600 p-8 rounded-lg text-white">
+                    <h3 class="text-2xl font-bold mb-4">Zones Desservies</h3>
+                    <ul class="space-y-2 mb-6">
+                        <li><i class="fas fa-check mr-2"></i>Marseille et son agglomération</li>
+                        <li><i class="fas fa-check mr-2"></i>Aix-en-Provence</li>
+                        <li><i class="fas fa-check mr-2"></i>Aubagne</li>
+                        <li><i class="fas fa-check mr-2"></i>Vitrolles</li>
+                        <li><i class="fas fa-check mr-2"></i>Salon-de-Provence</li>
+                        <li><i class="fas fa-check mr-2"></i>Toute la région PACA</li>
+                    </ul>
+                    <h3 class="text-2xl font-bold mb-4">Hôpitaux Partenaires</h3>
+                    <ul class="space-y-2">
+                        <li><i class="fas fa-hospital mr-2"></i>AP-HM (Marseille)</li>
+                        <li><i class="fas fa-hospital mr-2"></i>CHU d'Aix-en-Provence</li>
+                        <li><i class="fas fa-hospital mr-2"></i>Clinique La Casamance</li>
+                        <li><i class="fas fa-hospital mr-2"></i>Clinique Axium</li>
+                        <li><i class="fas fa-hospital mr-2"></i>Et bien d'autres...</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pied de page -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-ambulance text-blue-400 text-2xl mr-2"></i>
+                        <span class="text-xl font-bold">Taxi Médical PACA</span>
+                    </div>
+                    <p class="text-gray-400">Service de transport médical et hospitalier en région PACA. Disponibles 24h/24 pour vos besoins urgents ou planifiés.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Liens rapides</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#accueil" class="text-gray-400 hover:text-white transition">Accueil</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-white transition">Services</a></li>
+                        <li><a href="#tarifs" class="text-gray-400 hover:text-white transition">Tarifs</a></li>
+                        <li><a href="#reservation" class="text-gray-400 hover:text-white transition">Réservation</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Suivez-nous</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="bg-gray-700 p-2 rounded-lg hover:bg-blue-600 transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="bg-gray-700 p-2 rounded-lg hover:bg-blue-600 transition"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="bg-gray-700 p-2 rounded-lg hover:bg-blue-600 transition"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 Taxi Médical PACA. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bouton flottant pour appel rapide -->
+    <a href="tel:+33612345678" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition duration-300 z-50">
+        <i class="fas fa-phone text-2xl"></i>
+    </a>
+
+    <!-- Script pour le menu mobile -->
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
